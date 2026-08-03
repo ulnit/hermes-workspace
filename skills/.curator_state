@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/home/sean/.hermes/logs/curator/20260528-065115",
+  "last_run_at": "2026-05-28T06:51:15.283804+00:00",
+  "last_run_duration_seconds": 67.522978,
+  "last_run_summary": "auto: no changes; llm: I've reviewed both agent-created skills. Here's the honest assessment:\n\n## Analysis\n\nThere are only **2** agent-created skills, and they live in completely separate domains:\n\n| Skill | Domain | Nature |\n|-------|--------|--------|\n| `bug-bo…",
+  "last_run_summary_shown_at": null,
+  "paused": false,
+  "run_count": 2
+}
